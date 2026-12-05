@@ -64,4 +64,4 @@ This plugin sends an NPS survey after a ticket is resolved, scores the answers, 
 
 ## License
 
-MIT. Copyright (c) 2026 Escalated.dev. See [LICENSE](LICENSE).
+AGPL-3.0. Copyright (c) 2026 Escalated.dev. See [LICENSE](LICENSE).
