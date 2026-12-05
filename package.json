@@ -1,6 +1,7 @@
 {
   "name": "@escalated-dev/plugin-nps",
   "version": "0.1.0",
+  "license": "AGPL-3.0-only",
   "description": "Net Promoter Score surveys with automated scheduling and analytics — TypeScript SDK version",
   "main": "build/index.js",
   "types": "build/index.d.ts",
